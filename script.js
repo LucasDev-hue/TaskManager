@@ -1,9 +1,6 @@
-const inputTarefa = document.querySelector('inputTarefa')
-const tarefas = document.querySelector('.tarefas')
-const listaTarefas = document.querySelector('listaTarefas')
+const addTask = document.querySelector('.addTask')
+const taskScreen = document.querySelector('.taskScreen')
 
-function adicionar() {
-    let li = document.createElement('li')
-    li.innerHTML = inputTarefa.value
-    console.log(li.value)
-}
+addTask.addEventListener('click', () => {
+    taskScreen.classList.remove('taskScreen')
+})
